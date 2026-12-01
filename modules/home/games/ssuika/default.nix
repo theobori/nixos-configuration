@@ -16,5 +16,5 @@ in
     enable = mkBoolOpt false "Enable ssuika.";
   };
 
-  config = mkIf cfg.enable { home.packages = with pkgs.${namespace}; [ ssuika ]; };
+  config = mkIf cfg.enable { home.packages = with pkgs; [ ssuika ]; };
 }
