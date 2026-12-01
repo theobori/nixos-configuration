@@ -16,5 +16,5 @@ in
     enable = mkBoolOpt false "Whether or not to manage gophie.";
   };
 
-  config = mkIf cfg.enable { home.packages = [ pkgs.${namespace}.gophie ]; };
+  config = mkIf cfg.enable { home.packages = with pkgs; [ gophie ]; };
 }
