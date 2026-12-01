@@ -1875,11 +1875,11 @@
     },
     "unstable": {
       "locked": {
-        "lastModified": 1792229431,
-        "narHash": "sha256-Rx1Xt8ITSN8AkiJVroBgesR2LHnOtjIi0t8xGrr6FYQ=",
+        "lastModified": 1796138092,
+        "narHash": "sha256-dHRlbNCrvnZapdv0KPvPHjnZSAoSvVQlzErcPUK/onk=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "2e9e460569e5f3dee27fc5dde2c323e8c0b1d214",
+        "rev": "2f68193c2c76ca47ce26d37f165342d485684ea0",
         "type": "github"
       },
       "original": {
