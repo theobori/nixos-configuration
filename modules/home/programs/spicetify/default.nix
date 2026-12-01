@@ -32,17 +32,13 @@ in
           hidePodcasts
           shuffle
           history
-          betterGenres
           autoSkipVideo
           trashbin
-          wikify
           songStats
+          hidePodcasts
         ];
 
         enabledCustomApps = with spicePkgs.apps; [ lyricsPlus ];
-
-        theme = spicePkgs.themes.dracula;
-        # colorScheme = "dracula";
       };
   };
 }

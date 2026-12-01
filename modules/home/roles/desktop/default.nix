@@ -67,7 +67,7 @@ in
         xclicker = enabled;
         qbittorrent = enabled;
         qdirstat = enabled;
-        spicetify = disabled;
+        spicetify = enabled;
         pablodraw = enabled;
         libreoffice = enabled;
         localsend = enabled;
