@@ -85,5 +85,8 @@ in
         };
       });
     };
+
+    # handle bluetoothe device gesture
+    services.mpris-proxy.enable = true;
   };
 }
