@@ -1,7 +1,6 @@
 {
   config,
   lib,
-  pkgs,
   namespace,
   ...
 }:
@@ -17,9 +16,10 @@ in
   };
 
   config = mkIf cfg.enable {
-    home.packages = with pkgs; [
-      mtpfs
-      jmtpfs
+    home.packages = [
+      # removed from nixpkgs because they need the deprecated fuse2
+      #   mtpfs
+      #   jmtpfs
     ];
   };
 }

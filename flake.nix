@@ -10,9 +10,10 @@
     a.url = "github:theobori/a";
     nine-ports.url = "github:theobori/9ports";
 
-    xlibre-overlay.url = "git+https://codeberg.org/takagemacoed/xlibre-overlay";
+    # I disable it for the moment, see https://codeberg.org/takagemacoed/xlibre-overlay/issues/19
+    # xlibre-overlay.url = "git+https://codeberg.org/takagemacoed/xlibre-overlay?ref=dev-26.11";
 
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     qbittorrent-transient.url = "github:theobori/qbittorrent-transient";
 
     # We assume this version of nixpkgs is more updated than the `nixpkgs` input.
@@ -20,7 +21,7 @@
     unstable.url = "github:nixos/nixpkgs";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -42,7 +43,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    stylix.url = "github:danth/stylix/release-26.05";
+    stylix.url = "github:danth/stylix/release-26.11";
 
     nixgl.url = "github:nix-community/nixGL";
     nix-index-database.url = "github:nix-community/nix-index-database";
@@ -115,6 +116,9 @@
       channels-config = {
         allowUnfree = true;
         permittedInsecurePackages = [ "electron-39.8.10" ];
+        problems.handlers = {
+          "gtk+".broken = "warn"; # or "ignore"
+        };
       };
 
       overlays = with inputs; [
@@ -144,8 +148,8 @@
             home-manager.nixosModules.home-manager
             hosts.nixosModule
             stylix.nixosModules.stylix
-            xlibre-overlay.nixosModules.overlay-all-xlibre-drivers
-            xlibre-overlay.nixosModules.overlay-xlibre-xserver
+            # xlibre-overlay.nixosModules.overlay-all-xlibre-drivers
+            # xlibre-overlay.nixosModules.overlay-xlibre-xserver
             xremap-flake.nixosModules.default
             # keep-sorted end
           ];

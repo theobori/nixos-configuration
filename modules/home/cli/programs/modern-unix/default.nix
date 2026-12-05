@@ -39,7 +39,7 @@ in
       jqp
       jnv
       ouch
-      silver-searcher
+      silver-searcher-ng
       procs
       tokei
       scc

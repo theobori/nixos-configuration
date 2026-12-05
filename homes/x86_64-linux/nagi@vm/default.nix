@@ -16,5 +16,5 @@ in
     desktops.addons.plasma6 = enabled;
   };
 
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 }

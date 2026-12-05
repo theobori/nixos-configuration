@@ -59,8 +59,9 @@ in
     };
 
     desktops = {
-      plasma6 = enabled;
+      # plasma6 = enabled;
       # gnome = enabled;
+      xfce = enabled;
     };
 
     display-managers = {
@@ -92,5 +93,5 @@ in
 
   programs.fuse.userAllowOther = true;
 
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }

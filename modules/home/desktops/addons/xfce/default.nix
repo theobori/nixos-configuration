@@ -1,0 +1,84 @@
+{
+  config,
+  lib,
+  namespace,
+  pkgs,
+  ...
+}:
+let
+  inherit (lib) mkIf;
+  inherit (lib.${namespace}) mkBoolOpt;
+
+  cfg = config.${namespace}.desktops.addons.xfce;
+in
+{
+  options.${namespace}.desktops.addons.xfce = {
+    enable = mkBoolOpt false "Whether or not to enable xfce addons.";
+  };
+
+  config = mkIf cfg.enable {
+    home.packages = with pkgs; [
+      xfce4-icon-theme
+      dracula-icon-theme
+      pkgs.${namespace}.monolisa
+    ];
+
+    stylix = {
+      targets.gtk.enable = false;
+      targets.kde.enable = false;
+      targets.gnome.enable = false;
+    };
+
+    gtk = {
+      enable = true;
+      iconTheme = {
+        name = "Tela-circle-dracula-dark"; # test Tela-circle-dracula if not working
+        package = pkgs.tela-circle-icon-theme.override { colorVariants = [ "dracula" ]; };
+      };
+      theme = {
+        name = "Dracula";
+        package = pkgs.dracula-theme;
+      };
+      font = {
+        name = "MonoLisa";
+        size = 10;
+      };
+      gtk3.extraConfig = {
+        Settings = ''
+          gtk-application-prefer-dark-theme=1
+        '';
+      };
+      gtk4.extraConfig = {
+        Settings = ''
+          gtk-application-prefer-dark-theme=1
+        '';
+      };
+    };
+
+    home.pointerCursor = {
+      enable = true;
+      gtk.enable = true;
+      x11.enable = true;
+      package = pkgs.bibata-cursors;
+      name = "Bibata-Modern-Classic";
+      size = 24;
+    };
+
+    xfconf = {
+      settings = {
+        xfce4-keyboard-shortcuts = {
+          "commands/custom/<Super>r" = "xfce4-appfinder";
+          "commands/custom/<Super>v" = "xfce4-popup-clipman";
+        };
+        xfwm4 = {
+          "general/easy_click" = "Super";
+        };
+        xfce4-panel = {
+          "panels" = [ 1 ];
+          "plugins/clipman/settings/save-on-quit" = true;
+          "plugins/clipman/settings/max-texts-in-history" = 100;
+        };
+      };
+    };
+  };
+}

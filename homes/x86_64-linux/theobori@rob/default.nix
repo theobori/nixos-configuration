@@ -43,8 +43,9 @@ in
 
     desktops = {
       addons = {
-        plasma6 = enabled;
+        # plasma6 = enabled;
         # gnome = enabled;
+        xfce = enabled;
       };
     };
 
@@ -97,5 +98,5 @@ in
     };
   };
 
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 }

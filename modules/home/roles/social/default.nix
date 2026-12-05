@@ -6,7 +6,7 @@
 }:
 let
   inherit (lib) mkIf;
-  inherit (lib.${namespace}) mkBoolOpt enabled;
+  inherit (lib.${namespace}) mkBoolOpt enabled disabled;
 
   cfg = config.${namespace}.roles.social;
 in
@@ -21,7 +21,7 @@ in
         discord = enabled;
         dino = enabled;
         element-desktop = enabled;
-        pidgin = enabled;
+        pidgin = disabled;
         simplex-chat-desktop = enabled;
       };
     };

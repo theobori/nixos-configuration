@@ -16,6 +16,7 @@ in
     enable = mkBoolOpt false "Whether or not to manage pidgin.";
   };
 
+  # Removed from nixpkgs because it depends on gtk2
   config = mkIf cfg.enable {
     programs.pidgin = {
       enable = true;
