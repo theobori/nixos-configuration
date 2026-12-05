@@ -78,6 +78,10 @@ in
           "plugins/clipman/settings/save-on-quit" = true;
           "plugins/clipman/settings/max-texts-in-history" = 100;
         };
+        xfce4-screensaver = {
+          "saver/enabled" = false;
+          "lock/enabled" = false;
+        };
       }
       // (optionalAttrs config.stylix.enable {
         xfce4-desktop = {
