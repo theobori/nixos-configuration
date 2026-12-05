@@ -6,7 +6,7 @@
   ...
 }:
 let
-  inherit (lib) mkIf;
+  inherit (lib) mkIf optionalAttrs;
   inherit (lib.${namespace}) mkBoolOpt;
 
   cfg = config.${namespace}.desktops.addons.xfce;
@@ -78,7 +78,12 @@ in
           "plugins/clipman/settings/save-on-quit" = true;
           "plugins/clipman/settings/max-texts-in-history" = 100;
         };
-      };
+      }
+      // (optionalAttrs config.stylix.enable {
+        xfce4-desktop = {
+          "backdrop/screen0/monitoreDP-1/workspace0/last-image" = config.stylix.image;
+        };
+      });
     };
   };
 }
