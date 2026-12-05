@@ -27,6 +27,33 @@ in
       targets.gtk.enable = false;
       targets.kde.enable = false;
       targets.gnome.enable = false;
+      targets.qt.fonts.override = {
+        sizes = {
+          terminal = 11;
+          applications = 10;
+          popups = 11;
+        };
+
+        serif = {
+          package = pkgs.${namespace}.monolisa;
+          name = "MonoLisa";
+        };
+
+        sansSerif = {
+          package = pkgs.${namespace}.monolisa;
+          name = "MonoLisa";
+        };
+
+        monospace = {
+          package = pkgs.${namespace}.monolisa;
+          name = "MonoLisa";
+        };
+
+        emoji = {
+          package = pkgs.noto-fonts-color-emoji;
+          name = "Noto Color Emoji";
+        };
+      };
     };
 
     gtk = {
