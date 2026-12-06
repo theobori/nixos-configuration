@@ -102,6 +102,7 @@ in
         };
         xfce4-panel = {
           "panels" = [ 1 ];
+          "panels/panel-1/output-name" = "Primary";
           "plugins/clipman/settings/save-on-quit" = true;
           "plugins/clipman/settings/max-texts-in-history" = 100;
         };
@@ -114,7 +115,6 @@ in
         xfce4-desktop = {
           "backdrop/screen0/monitoreDP-1/workspace0/last-image" = config.stylix.image;
           "backdrop/screen0/monitorDP-2-1/workspace0/last-image" = config.stylix.image;
-
         };
       });
     };
