@@ -113,6 +113,8 @@ in
       // (optionalAttrs config.stylix.enable {
         xfce4-desktop = {
           "backdrop/screen0/monitoreDP-1/workspace0/last-image" = config.stylix.image;
+          "backdrop/screen0/monitorDP-2-1/workspace0/last-image" = config.stylix.image;
+
         };
       });
     };
