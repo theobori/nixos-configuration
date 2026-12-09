@@ -110,6 +110,16 @@ in
           "saver/enabled" = false;
           "lock/enabled" = false;
         };
+        pointers = {
+          "Keychron_Keychron_Q2_Mouse/Acceleration" = 0;
+          "Keychron_Keychron_Q2_Mouse/Properties/libinput_Accel_Profile_Enabled" = [
+            0
+            1
+            0
+          ];
+          "Keychron_Keychron_Q2_Mouse/RightHanded" = true;
+          "Keychron_Keychron_Q2_Mouse/Threshold" = 1;
+        };
       }
       // (optionalAttrs config.stylix.enable {
         xfce4-desktop = {

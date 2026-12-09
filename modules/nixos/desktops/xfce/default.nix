@@ -26,6 +26,7 @@ in
     };
 
     services.displayManager.defaultSession = "xfce";
+    services.libinput.mouse.middleEmulation = false;
 
     environment = {
       systemPackages = with pkgs; [
