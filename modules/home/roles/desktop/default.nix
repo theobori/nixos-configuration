@@ -59,6 +59,10 @@ in
         openshot = enabled;
       };
 
+      services = {
+        flameshot = enabled;
+      };
+
       programs = {
         inkscape = enabled;
         libresprite = enabled;
