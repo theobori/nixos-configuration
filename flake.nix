@@ -11,7 +11,7 @@
     nine-ports.url = "github:theobori/9ports";
 
     # I disable it for the moment, see https://codeberg.org/takagemacoed/xlibre-overlay/issues/19
-    # xlibre-overlay.url = "git+https://codeberg.org/takagemacoed/xlibre-overlay?ref=dev-26.11";
+    xlibre-overlay.url = "git+https://codeberg.org/takagemacoed/xlibre-overlay?ref=dev-26.11";
 
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     qbittorrent-transient.url = "github:theobori/qbittorrent-transient";
@@ -148,8 +148,8 @@
             home-manager.nixosModules.home-manager
             hosts.nixosModule
             stylix.nixosModules.stylix
-            # xlibre-overlay.nixosModules.overlay-all-xlibre-drivers
-            # xlibre-overlay.nixosModules.overlay-xlibre-xserver
+            xlibre-overlay.nixosModules.overlay-all-xlibre-drivers
+            xlibre-overlay.nixosModules.overlay-xlibre-xserver
             xremap-flake.nixosModules.default
             # keep-sorted end
           ];
