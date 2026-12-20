@@ -55,7 +55,7 @@ in
 
     hardware = {
       corsair = disabled; # Not using my CORSAIR keyboard anymore.
-      razer = disabled; # Not using my Razer keyboard anymore.
+      razer = enabled; # Not using my Razer keyboard anymore.
     };
 
     desktops = {

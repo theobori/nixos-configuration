@@ -14,7 +14,7 @@ in
     };
 
     hardware = {
-      razer = disabled;
+      razer = enabled;
     };
 
     roles = {
