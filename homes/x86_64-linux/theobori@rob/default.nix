@@ -95,6 +95,7 @@ in
       grip = enabled;
       geiser = enabled;
       dracula-theme = enabled;
+      md-to-org = enabled;
     };
   };
 
