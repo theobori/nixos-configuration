@@ -10,7 +10,8 @@
     a.url = "github:theobori/a";
     nine-ports.url = "github:theobori/9ports";
 
-    # I disable it for the moment, see https://codeberg.org/takagemacoed/xlibre-overlay/issues/19
+    floorp.url = "github:Floorp-Projects/Floorp-Nix";
+
     xlibre-overlay.url = "git+https://codeberg.org/takagemacoed/xlibre-overlay?ref=dev-26.11";
 
     nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";

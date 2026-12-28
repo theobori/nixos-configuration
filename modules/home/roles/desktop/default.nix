@@ -28,6 +28,8 @@ in
       # keep-sorted start block=yes newline_separated=yes
       browsers = {
         firefox = disabled;
+        # error: 'floorp-bin' has been removed due to limited maintainer capacity to keep up with updates, as well as no committer being listed as maintainer.
+        #
         floorp = enabled;
         librewolf = enabled;
         lagrange = enabled;

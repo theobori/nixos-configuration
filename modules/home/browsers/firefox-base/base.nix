@@ -269,11 +269,12 @@ in
     programs.${browserName} = {
       enable = true;
       inherit package;
+      inherit (cfg) policies;
 
       profiles = {
         ${config.${namespace}.user.name} = {
           id = 0;
-          inherit (config.${namespace}.user) name;
+          path = "{config.${namespace}.user.name}";
 
           bookmarks = {
             force = true;
