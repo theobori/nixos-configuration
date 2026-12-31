@@ -9,6 +9,8 @@
 
     a.url = "github:theobori/a";
     nine-ports.url = "github:theobori/9ports";
+    lueur.url = "github:theobori/lueur";
+    lueur-transient.url = "github:theobori/lueur-transient";
 
     floorp.url = "github:Floorp-Projects/Floorp-Nix";
 

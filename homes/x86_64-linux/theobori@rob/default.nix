@@ -96,6 +96,7 @@ in
       geiser = enabled;
       dracula-theme = enabled;
       md-to-org = enabled;
+      lueur-transient = enabled;
     };
   };
 
